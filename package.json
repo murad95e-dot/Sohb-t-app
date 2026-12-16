@@ -1,0 +1,17 @@
+{
+  "name": "sohbet",
+  "version": "1.0.0",
+  "description": "Mesajlasma, status, qrup, zeng ve destek paneli",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.13",
+    "socket.io": "^4.7.5"
+  }
+}
